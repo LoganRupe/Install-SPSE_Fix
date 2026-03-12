@@ -334,3 +334,4 @@ if ($srvSPTimerv4.Status -ne "Running")
 
 Write-Host 
 Write-Host -ForegroundColor Green "Service restart completed."
+
